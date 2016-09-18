@@ -1,0 +1,1 @@
+[Home](https://github.com/TreyRuffy/Treys-Auto-Smelt/wiki)
