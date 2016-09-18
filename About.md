@@ -1,0 +1,1 @@
+### This plugin allows you to automatically smelt ores (Iron, gold, etc.) or even smelt food (porkchops, beef, etc.)
